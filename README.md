@@ -4,6 +4,7 @@ Microsserviço de **Empréstimos** do sistema [Repositório das Letras](https://
 
 Registra empréstimos e devoluções. Valida o leitor e o livro antes de emprestar.
 
+
 ## Endpoints
 
 | Método | Rota                                                    | Descrição                                          |
